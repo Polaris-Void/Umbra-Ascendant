@@ -1,6 +1,6 @@
-**A cinematic black-hole odyssey — ray-traced live on your GPU, in one offline HTML file.**
+<div align="center">
 
-Umbra Ascendant is a playable general-relativity toybox. Photon paths are integrated through the Schwarzschild metric per-pixel in a WebGL2 fragment shader, so the Einstein ring, the photon ring, the lensed far side of the accretion disk and the pitch-black shadow all emerge from the mathematics rather than being painted on. Around that singularity spins the real Solar System — every planet, five dwarfs and the Moon, with true masses and radii — ready to be devoured, or staged into binary dances, cluster implosions and horizon-kissing mergers. Everything — engine, physics, procedural audio, Vazirmatn typeface and the bilingual interface — ships inside a single 512 KB `index.html` with zero runtime dependencies and zero network requests.
+English | [فارسی](README.FA.md)
 
 [![single file](https://img.shields.io/badge/build-single%20HTML-2dd4bf)](#play)
 [![WebGL2](https://img.shields.io/badge/render-WebGL2%20%2B%20Canvas%202D-8a6320)](#how-it-works)
@@ -8,15 +8,21 @@ Umbra Ascendant is a playable general-relativity toybox. Photon paths are integr
 [![languages](https://img.shields.io/badge/languages-English%20%C2%B7%20%D9%81%D8%A7%D8%B1%D8%B3%DB%8C-0b7d72)](#faq)
 [![telemetry](https://img.shields.io/badge/telemetry-none-0b7d72)](#privacy)
 
-English | [فارسی](README.FA.md)
+<a href="#play"><img src="preview-start.png" alt="Umbra Ascendant — start screen" width="100%"></a>
+
+**A cinematic black-hole odyssey — ray-traced live on your GPU, in one offline HTML file.**
+
+</div>
 
 ---
 
+Umbra Ascendant is a playable general-relativity toybox. Photon paths are integrated through the Schwarzschild metric per-pixel in a WebGL2 fragment shader, so the Einstein ring, the photon ring, the lensed far side of the accretion disk and the pitch-black shadow all emerge from the mathematics rather than being painted on. Around that singularity spins the real Solar System — every planet, five dwarfs and the Moon, with true masses and radii — ready to be devoured, or staged into binary dances, cluster implosions and horizon-kissing mergers. Everything — engine, physics, procedural audio, Vazirmatn typeface and the bilingual interface — ships inside a single 512 KB `index.html` with zero runtime dependencies and zero network requests.
+
 "Umbra" is the darkest region of a shadow — the part where the light source is fully occluded — and it is exactly what a black hole casts on the sky. "Ascendant" is the climb through seven cosmic eras. The Persian name, **اوجِ سایه**, is the apex of shadow.
 
-| The start screen | Evolution — mid tidal combo | The sandbox — Solar System scenario |
-| :---: | :---: | :---: |
-| ![Start screen](assets/preview-start.png) | ![Evolution gameplay](assets/preview-evolution.png) | ![Sandbox with the Solar System scenario](assets/preview-sandbox.png) |
+| Evolution — mid tidal combo | The sandbox — Solar System scenario |
+| :---: | :---: |
+| ![Evolution gameplay](preview-evolution.png) | ![Sandbox with the Solar System scenario](preview-sandbox.png) |
 
 ## Play
 
