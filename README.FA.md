@@ -3,7 +3,7 @@
 [English](README.md) | فارسی
 
 [![تک‌فایل](https://img.shields.io/badge/build-single%20HTML-2dd4bf)](#بازی)
-[![WebGL2](https://img.shields.io/badge/render-WebGL2%20%2B%20Canvas%202D-8a6320)](#چطور-کار-میکند)
+[![WebGL2](https://img.shields.io/badge/render-WebGL2%20%2B%20Canvas%202D-8a6320)](#چطور-کار-می‌کند)
 [![بدون وابستگی](https://img.shields.io/badge/runtime%20dependencies-0-2ea44f)](#بازی)
 [![دوزبانه](https://img.shields.io/badge/languages-English%20%C2%B7%20%D9%81%D8%A7%D8%B1%D8%B3%DB%8C-0b7d72)](#پرسش‌های-پرتکرار)
 [![بدون تله‌متری](https://img.shields.io/badge/telemetry-none-0b7d72)](#حریم-خصوصی)
