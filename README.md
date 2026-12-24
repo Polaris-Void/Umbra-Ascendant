@@ -78,8 +78,8 @@ And in the simulation layer: softened Newtonian N-body gravity with a symplectic
 | :--- | :--- | :--- | :--- |
 | `W A S D` / arrows / hold pointer | steer the hole | left-drag from a point | slingshot-launch a body (with live trajectory preview) |
 | `Space` | gravitational-wave surge | `1`–`0` | pick the launch tool |
-| `Shift` (hold) or the button | time dilation | wheel | zoom · right-drag | move the hole |
-| `P` / `Esc` | pause | `L` | laboratory panel · `.` | single-step |
+| `Shift` (hold) or the button | time dilation | wheel · right-drag | zoom · move the hole |
+| `P` / `Esc` | pause | `L` · `.` | laboratory panel · single-step |
 | `C` · `F` · `M` · `G` | photo · fullscreen · mute · grid | `Space` | pause the lab · `C` · `F` · `M` · `G` as above |
 
 On touch: drag steers in Evolution; tap drops a body and drag-back slingshots in Sandbox.
@@ -128,7 +128,3 @@ Offline: completely. Phones: tuned for it — panels collapse to phone widths, d
 
 **My laptop fans spin up.**
 The ray tracer is capped at ~2.6 MP of internal resolution and auto-scales down if the frame rate drops — within about two seconds, not twenty; "Lite" quality mode in Settings halves it further.
-
-## Credits
-
-Made by [Polaris-Void](https://github.com/Polaris-Void) · UI in the [Rastyar](https://github.com/Polaris-Void/Rastyar) design language · Vazirmatn typeface (SIL OFL) · Solar System data from NASA fact sheets · single-file, zero dependencies.
