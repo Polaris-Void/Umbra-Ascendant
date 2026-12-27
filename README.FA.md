@@ -2,13 +2,18 @@
 
 [English](README.md) | فارسی
 
-[![تک‌فایل](https://img.shields.io/badge/build-single%20HTML-2dd4bf)](#بازی)
-[![WebGL2](https://img.shields.io/badge/render-WebGL2%20%2B%20Canvas%202D-8a6320)](#چطور-کار-می‌کند)
-[![بدون وابستگی](https://img.shields.io/badge/runtime%20dependencies-0-2ea44f)](#بازی)
-[![دوزبانه](https://img.shields.io/badge/languages-English%20%C2%B7%20%D9%81%D8%A7%D8%B1%D8%B3%DB%8C-0b7d72)](#پرسش‌های-پرتکرار)
-[![بدون تله‌متری](https://img.shields.io/badge/telemetry-none-0b7d72)](#حریم-خصوصی)
+**نسخهٔ ۵ · ۲ حالت · ۷ دوران · ۳۳ نوع جرم · ≈۵۰۱ کیلوبایت**
 
-<a href="#بازی"><img src="preview-start.png" alt="اوجِ سایه — صفحه‌ی شروع" width="100%"></a>
+[![آفلاین صددرصد](https://img.shields.io/badge/offline-100%25-0b7d72)](#)
+[![یک فایل HTML](https://img.shields.io/badge/file-one%20HTML-2dd4bf)](#)
+[![بدون داده‌برداری](https://img.shields.io/badge/telemetry-none-0b7d72)](#)
+[![بدون وابستگی](https://img.shields.io/badge/dependencies-0-2ea44f)](#)
+[![فارسی و انگلیسی](https://img.shields.io/badge/i18n-fa%20%C2%B7%20en-d4a72c)](#)
+[![مجوز آپاچی ۲](https://img.shields.io/badge/license-Apache--2.0-blue)](#)
+
+**▶ [بازی آنلاین](https://polaris-void.github.io/Umbra-Ascendant/)** · **⬇ [دانلود Umbra-Ascendant.html (نسخهٔ ۵)](https://github.com/Polaris-Void/Umbra-Ascendant/releases/download/v5/Umbra-Ascendant.html)**
+
+<a href="#بازی"><img src="PREVIEW-START.png" alt="اوجِ سایه — صفحه‌ی شروع" width="100%"></a>
 
 **یک اُدیسه‌ی سینمایی سیاه‌چاله — ردیابی پرتو، زنده روی کارت گرافیک شما، در یک فایل HTML آفلاین.**
 
@@ -20,29 +25,35 @@
 
 «سایه» (Umbra) تاریک‌ترین بخشِ یک سایه است — بخشی که منبع نور کاملاً پوشانده شده — و دقیقاً همان چیزی است که یک سیاه‌چاله بر آسمان می‌افکند. «اوج» (Ascendant) صعود از میان هفت دورانِ کیهانی است. نامِ فارسیِ پروژه، **اوجِ سایه**، همان قله‌ی سایه است.
 
-| تکامل — میانه‌ی یک کمبوی کشندی | آزمایشگاه — سناریوی منظومه‌ی شمسی |
-| :---: | :---: |
-| ![گیم‌پلی تکامل](preview-evolution.png) | ![آزمایشگاه با سناریوی منظومه‌ی شمسی](preview-sandbox.png) |
+<table dir="rtl" width="100%">
+<thead><tr><th align="right">تکامل — میانه‌ی یک کمبوی کشندی</th><th align="right">آزمایشگاه — سناریوی منظومه‌ی شمسی</th></tr></thead><tbody>
+<tr><td align="right"><img src="PREVIEW-EVOLUTION.png" alt="گیم‌پلی تکامل" width="100%"></td><td align="right"><img src="PREVIEW-SANDBOX.png" alt="آزمایشگاه با سناریوی منظومه‌ی شمسی" width="100%"></td></tr>
+</tbody></table>
+
 
 ## بازی
 
-| چطور | کجا |
-| :--- | :--- |
-| **در مرورگر** | [polaris-void.github.io/Umbra-Ascendant](https://polaris-void.github.io/Umbra-Ascendant/) — بدون نیاز به نصب |
-| **دانلود و نگه‌داشتن** | فایل `Umbra-Ascendant.html` را از [ریلیز v5](../../releases) دانلود کنید و دوبار روی آن کلیک کنید — بدون سرور، بدون اینترنت؛ از خودِ فایل اجرا می‌شود |
-| **از همین ریپو** | `index.html` در ریشه‌ی ریپو همان فایلی است که GitHub Pages سرو می‌کند — همین را به‌صورت محلی باز کنید |
+<table dir="rtl" width="100%">
+<thead><tr><th align="right">چطور</th><th align="right">کجا</th></tr></thead><tbody>
+<tr><td align="right"><strong>در مرورگر</strong></td><td align="right"><a href="https://polaris-void.github.io/Umbra-Ascendant/">polaris-void.github.io/Umbra-Ascendant</a> — بدون نیاز به نصب</td></tr>
+<tr><td align="right"><strong>دانلود و نگه‌داشتن</strong></td><td align="right">فایل <code>Umbra-Ascendant.html</code> را از <a href="../../releases">ریلیز v5</a> دانلود کنید و دوبار روی آن کلیک کنید — بدون سرور، بدون اینترنت؛ از خودِ فایل اجرا می‌شود</td></tr>
+<tr><td align="right"><strong>از همین ریپو</strong></td><td align="right"><code>index.html</code> در ریشه‌ی ریپو همان فایلی است که GitHub Pages سرو می‌کند — همین را به‌صورت محلی باز کنید</td></tr>
+</tbody></table>
+
 
 رابط کاربری به‌طور پیش‌فرض انگلیسی است؛ **فارسی** در همه‌ی صفحه‌ها فقط یک کلیک فاصله دارد — کاملاً آینه‌شده و راست‌به‌چپ.
 
 ## دو شیوه‌ی بازی
 
-| | **تکامل** | **آزمایشگاهِ آزاد** |
-| :--- | :--- | :--- |
-| ایده | یک تکینگیِ گرسنه را در هفت دورانِ کیهانی هدایت کن — جهان‌ها را متلاشی کن، کمبوهای کشندی را پشت‌سرهم بساز و از هر رقیبی بزرگ‌تر شو. | یک آزمایشگاه کیهانی: کلِ منظومه‌ی شمسی را گردِ افق بچین، گرانش و زمان را خم کن و ادغام‌ها را رقم بزن. |
-| شرط برد | از دورانِ فراپرجرم فراتر برو و به تعالی برس | ندارد — اسباب‌بازی است |
-| شرط باخت | تبخیر تا نیستی، یا بلعیده‌شدن به دست رقیبِ بزرگ‌تر | ندارد |
-| سامانه‌ها | امتیاز، کمبو ×۲ تا ×۲۰، جهشِ موج گرانشی، اتساعِ زمان، رقبا، مگنتارها | ۱۰ ابزار پرتاب، ۷ سناریوی آماده، لغزنده‌های G (ثابت گرانش) / زمان / جرم / اسپین، مکث و گام‌به‌گام |
-| دوربین | سیاه‌چاله را دنبال می‌کند و بلعیدن‌ها سینمایی می‌شوند | تنظیم خودکار یا بزرگ‌نمایی دستی با چرخ ماوس؛ جابه‌جایی سیاه‌چاله با کشیدن با دکمه‌ی راست |
+<table dir="rtl" width="100%">
+<thead><tr><th align="right"></th><th align="right"><strong>تکامل</strong></th><th align="right"><strong>آزمایشگاهِ آزاد</strong></th></tr></thead><tbody>
+<tr><td align="right">ایده</td><td align="right">یک تکینگیِ گرسنه را در هفت دورانِ کیهانی هدایت کن — جهان‌ها را متلاشی کن، کمبوهای کشندی را پشت‌سرهم بساز و از هر رقیبی بزرگ‌تر شو.</td><td align="right">یک آزمایشگاه کیهانی: کلِ منظومه‌ی شمسی را گردِ افق بچین، گرانش و زمان را خم کن و ادغام‌ها را رقم بزن.</td></tr>
+<tr><td align="right">شرط برد</td><td align="right">از دورانِ فراپرجرم فراتر برو و به تعالی برس</td><td align="right">ندارد — اسباب‌بازی است</td></tr>
+<tr><td align="right">شرط باخت</td><td align="right">تبخیر تا نیستی، یا بلعیده‌شدن به دست رقیبِ بزرگ‌تر</td><td align="right">ندارد</td></tr>
+<tr><td align="right">سامانه‌ها</td><td align="right">امتیاز، کمبو ×۲ تا ×۲۰، جهشِ موج گرانشی، اتساعِ زمان، رقبا، مگنتارها</td><td align="right">۱۰ ابزار پرتاب، ۷ سناریوی آماده، لغزنده‌های G (ثابت گرانش) / زمان / جرم / اسپین، مکث و گام‌به‌گام</td></tr>
+<tr><td align="right">دوربین</td><td align="right">سیاه‌چاله را دنبال می‌کند و بلعیدن‌ها سینمایی می‌شوند</td><td align="right">تنظیم خودکار یا بزرگ‌نمایی دستی با چرخ ماوس؛ جابه‌جایی سیاه‌چاله با کشیدن با دکمه‌ی راست</td></tr>
+</tbody></table>
+
 
 ## آنچه واقعاً ردیابی پرتو می‌شود
 
@@ -74,27 +85,31 @@
 
 ## کنترل‌ها
 
-| تکامل | | آزمایشگاه | |
-| :--- | :--- | :--- | :--- |
-| `W A S D` / کلیدهای جهت / نگه‌داشتن اشاره‌گر | هدایت سیاه‌چاله | کشیدن با دکمه‌ی چپ از یک نقطه | پرتاب فلاخنی (با پیش‌نمایش زنده‌ی مسیر) |
-| `Space` | جهشِ موج گرانشی | `1`–`0` | انتخاب ابزار پرتاب |
-| `Shift` (نگه‌داشتن) یا دکمه | اتساعِ زمان | چرخ ماوس · کشیدن با دکمه‌ی راست | بزرگ‌نمایی · جابه‌جایی سیاه‌چاله |
-| `P` / `Esc` | مکث | `L` · `.` | پنل آزمایشگاه · گام‌به‌گام |
-| `C` · `F` · `M` · `G` | عکس · تمام‌صفحه · بی‌صدا · شبکه | `Space` | مکث آزمایشگاه · `C` · `F` · `M` · `G` مانند بالا |
+<table dir="rtl" width="100%">
+<thead><tr><th align="right">تکامل</th><th align="right"></th><th align="right">آزمایشگاه</th><th align="right"></th></tr></thead><tbody>
+<tr><td align="right"><code>W A S D</code> / کلیدهای جهت / نگه‌داشتن اشاره‌گر</td><td align="right">هدایت سیاه‌چاله</td><td align="right">کشیدن با دکمه‌ی چپ از یک نقطه</td><td align="right">پرتاب فلاخنی (با پیش‌نمایش زنده‌ی مسیر)</td></tr>
+<tr><td align="right"><code>Space</code></td><td align="right">جهشِ موج گرانشی</td><td align="right"><code>1</code>–<code>0</code></td><td align="right">انتخاب ابزار پرتاب</td></tr>
+<tr><td align="right"><code>Shift</code> (نگه‌داشتن) یا دکمه</td><td align="right">اتساعِ زمان</td><td align="right">چرخ ماوس · کشیدن با دکمه‌ی راست</td><td align="right">بزرگ‌نمایی · جابه‌جایی سیاه‌چاله</td></tr>
+<tr><td align="right"><code>P</code> / <code>Esc</code></td><td align="right">مکث</td><td align="right"><code>L</code> · <code>.</code></td><td align="right">پنل آزمایشگاه · گام‌به‌گام</td></tr>
+<tr><td align="right"><code>C</code> · <code>F</code> · <code>M</code> · <code>G</code></td><td align="right">عکس · تمام‌صفحه · بی‌صدا · شبکه</td><td align="right"><code>Space</code></td><td align="right">مکث آزمایشگاه · <code>C</code> · <code>F</code> · <code>M</code> · <code>G</code> مانند بالا</td></tr>
+</tbody></table>
+
 
 روی لمس: در «تکامل» با کشیدن هدایت کن؛ در «آزمایشگاه» ضربه یک جرم را رها می‌کند و کشیدنِ به عقب، پرتاب فلاخنی است.
 
 ## هفت دوران
 
-| دوران | آستانه‌ی جرم | چه حسی دارد |
-| :--- | :--- | :--- |
-| **۱ — کوانتومیِ ریز** | ۱۰⁻⁶ M☉ | نجوایی از فضازمان که بی‌خوراک محو می‌شود. |
-| **۲ — جرم ستاره‌ای** | ≈ ۳ M☉ | زاده‌ی مرگِ یک ستاره؛ گرسنه. |
-| **۳ — میان‌جرم** | ≈ ۳۰۰ M☉ | حلقه‌ی گمشده‌ی کیهان. |
-| **۴ — ابرپرجرم** | ≈ ۳×۱۰⁵ M☉ | قلبِ یک کهکشان. |
-| **۵ — کوازار** | ≈ ۲×۱۰⁹ M☉ | درخشان‌ترین موتور جهان. |
-| **۶ — فراپرجرم** | ≈ ۶×۱۰¹⁰ M☉ | هم‌ترازِ سنگین‌ترین سیاه‌چاله‌های ثبت‌شده. |
-| **۷ — ماوراء** | ≥ ۱۰¹² M☉ | از هر هیولای فهرست‌شده فراتر رفته‌ای؛ حتی نور هم به سوی تو خم می‌شود. |
+<table dir="rtl" width="100%">
+<thead><tr><th align="right">دوران</th><th align="right">آستانه‌ی جرم</th><th align="right">چه حسی دارد</th></tr></thead><tbody>
+<tr><td align="right"><strong>۱ — کوانتومیِ ریز</strong></td><td align="right">۱۰⁻⁶ M☉</td><td align="right">نجوایی از فضازمان که بی‌خوراک محو می‌شود.</td></tr>
+<tr><td align="right"><strong>۲ — جرم ستاره‌ای</strong></td><td align="right">≈ ۳ M☉</td><td align="right">زاده‌ی مرگِ یک ستاره؛ گرسنه.</td></tr>
+<tr><td align="right"><strong>۳ — میان‌جرم</strong></td><td align="right">≈ ۳۰۰ M☉</td><td align="right">حلقه‌ی گمشده‌ی کیهان.</td></tr>
+<tr><td align="right"><strong>۴ — ابرپرجرم</strong></td><td align="right">≈ ۳×۱۰⁵ M☉</td><td align="right">قلبِ یک کهکشان.</td></tr>
+<tr><td align="right"><strong>۵ — کوازار</strong></td><td align="right">≈ ۲×۱۰⁹ M☉</td><td align="right">درخشان‌ترین موتور جهان.</td></tr>
+<tr><td align="right"><strong>۶ — فراپرجرم</strong></td><td align="right">≈ ۶×۱۰¹⁰ M☉</td><td align="right">هم‌ترازِ سنگین‌ترین سیاه‌چاله‌های ثبت‌شده.</td></tr>
+<tr><td align="right"><strong>۷ — ماوراء</strong></td><td align="right">≥ ۱۰¹² M☉</td><td align="right">از هر هیولای فهرست‌شده فراتر رفته‌ای؛ حتی نور هم به سوی تو خم می‌شود.</td></tr>
+</tbody></table>
+
 
 ## چطور کار می‌کند
 
@@ -128,3 +143,21 @@
 
 **پنکه‌ی لپ‌تاپم به کار می‌افتد.**
 ردیاب پرتو سقفِ حدود ۲٫۶ مگاپیکسل وضوح داخلی دارد و با افت نرخ فریم خودش را پایین می‌آورد — در حدود دو ثانیه، نه بیست ثانیه؛ حالتِ «سبک» در تنظیمات باز هم آن را نصف می‌کند.
+
+## ساختار پروژه
+
+```
+Umbra-Ascendant/
+├── index.html             ← کل اودیسه (≈۵۰۱KB، آفلاین)
+├── README.md              ← مستندات (انگلیسی)
+├── README.FA.md           ← همین فایل، فارسی
+├── PREVIEW-START.png      ← تصویر صفحهٔ آغاز
+├── PREVIEW-EVOLUTION.png  ← گیم‌پلی تکامل
+├── PREVIEW-SANDBOX.png    ← آزمایشگاه، سناریوی منظومهٔ شمسی
+├── LICENSE                ← مجوز آپاچی ۲٫۰
+└── SECURITY.md            ← سیاست امنیتی و سلب مسئولیت حقوقی
+```
+
+## مجوز
+
+تحت [مجوز آپاچی ۲٫۰](LICENSE) منتشر شده است؛ سیاست امنیتی و سلب مسئولیت در [SECURITY.md](SECURITY.md) آمده است.

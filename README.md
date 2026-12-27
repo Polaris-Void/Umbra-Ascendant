@@ -2,13 +2,18 @@
 
 English | [فارسی](README.FA.md)
 
-[![single file](https://img.shields.io/badge/build-single%20HTML-2dd4bf)](#play)
-[![WebGL2](https://img.shields.io/badge/render-WebGL2%20%2B%20Canvas%202D-8a6320)](#how-it-works)
-[![dependencies](https://img.shields.io/badge/runtime%20dependencies-0-2ea44f)](#play)
-[![languages](https://img.shields.io/badge/languages-English%20%C2%B7%20%D9%81%D8%A7%D8%B1%D8%B3%DB%8C-0b7d72)](#faq)
-[![telemetry](https://img.shields.io/badge/telemetry-none-0b7d72)](#privacy)
+**v5 · 2 modes · 7 eras · 33 body kinds · ≈501 KiB**
 
-<a href="#play"><img src="preview-start.png" alt="Umbra Ascendant — start screen" width="100%"></a>
+[![offline 100%](https://img.shields.io/badge/offline-100%25-0b7d72)](#)
+[![one HTML file](https://img.shields.io/badge/file-one%20HTML-2dd4bf)](#)
+[![no telemetry](https://img.shields.io/badge/telemetry-none-0b7d72)](#)
+[![zero dependencies](https://img.shields.io/badge/dependencies-0-2ea44f)](#)
+[![Persian and English](https://img.shields.io/badge/i18n-fa%20%C2%B7%20en-d4a72c)](#)
+[![Apache 2.0 license](https://img.shields.io/badge/license-Apache--2.0-blue)](#)
+
+**▶ [Play online](https://polaris-void.github.io/Umbra-Ascendant/)** · **⬇ [Download Umbra-Ascendant.html (v5)](https://github.com/Polaris-Void/Umbra-Ascendant/releases/download/v5/Umbra-Ascendant.html)** · [Two ways to play](#two-ways-to-play) · [Controls](#controls) · [How it works](#how-it-works)
+
+<a href="#play"><img src="PREVIEW-START.png" alt="Umbra Ascendant — start screen" width="100%"></a>
 
 **A cinematic black-hole odyssey — ray-traced live on your GPU, in one offline HTML file.**
 
@@ -20,29 +25,35 @@ Umbra Ascendant is a playable general-relativity toybox. Photon paths are integr
 
 "Umbra" is the darkest region of a shadow — the part where the light source is fully occluded — and it is exactly what a black hole casts on the sky. "Ascendant" is the climb through seven cosmic eras. The Persian name, **اوجِ سایه**, is the apex of shadow.
 
-| Evolution — mid tidal combo | The sandbox — Solar System scenario |
-| :---: | :---: |
-| ![Evolution gameplay](preview-evolution.png) | ![Sandbox with the Solar System scenario](preview-sandbox.png) |
+<table width="100%">
+<thead><tr><th align="left">Evolution — mid tidal combo</th><th align="left">The sandbox — Solar System scenario</th></tr></thead><tbody>
+<tr><td align="left"><img src="PREVIEW-EVOLUTION.png" alt="Evolution gameplay" width="100%"></td><td align="left"><img src="PREVIEW-SANDBOX.png" alt="Sandbox with the Solar System scenario" width="100%"></td></tr>
+</tbody></table>
+
 
 ## Play
 
-| How | Where |
-| :--- | :--- |
-| **In the browser** | [polaris-void.github.io/Umbra-Ascendant](https://polaris-void.github.io/Umbra-Ascendant/) — nothing to install |
-| **Download & keep** | Grab `Umbra-Ascendant.html` from the [v5 release](../../releases) and double-click it — no server, no internet, it runs from the file itself |
-| **From this repo** | The `index.html` at the root is the same artifact Pages serves — open it locally |
+<table width="100%">
+<thead><tr><th align="left">How</th><th align="left">Where</th></tr></thead><tbody>
+<tr><td align="left"><strong>In the browser</strong></td><td align="left"><a href="https://polaris-void.github.io/Umbra-Ascendant/">polaris-void.github.io/Umbra-Ascendant</a> — nothing to install</td></tr>
+<tr><td align="left"><strong>Download &amp; keep</strong></td><td align="left">Grab <code>Umbra-Ascendant.html</code> from the <a href="../../releases">v5 release</a> and double-click it — no server, no internet, it runs from the file itself</td></tr>
+<tr><td align="left"><strong>From this repo</strong></td><td align="left">The <code>index.html</code> at the root is the same artifact Pages serves — open it locally</td></tr>
+</tbody></table>
+
 
 The interface opens in English by default; **فارسی** is one click away on every screen, fully mirrored right-to-left.
 
 ## Two ways to play
 
-| | **Evolution** | **Sandbox** |
-| :--- | :--- | :--- |
-| The pitch | Pilot a starving singularity through seven cosmic eras — shred worlds, chain tidal combos, outgrow every rival. | A physics laboratory: drop the whole Solar System around the horizon, bend gravity and time, stage mergers. |
-| Win condition | Ascend past the Ultramassive era and transcend | None — it is a toy |
-| Lose condition | Evaporate to nothing, or be swallowed by a bigger rival | None |
-| Systems | Score, combos ×2–×20, gravitational-wave surge, time dilation, rivals, magnetars | 10 launch tools, 7 staged scenarios, G / time / mass / spin sliders, pause & single-step |
-| Camera | Follows the hole, eats get cinematic | Auto-fit or manual wheel-zoom, right-drag to move the hole |
+<table width="100%">
+<thead><tr><th align="left"></th><th align="left"><strong>Evolution</strong></th><th align="left"><strong>Sandbox</strong></th></tr></thead><tbody>
+<tr><td align="left">The pitch</td><td align="left">Pilot a starving singularity through seven cosmic eras — shred worlds, chain tidal combos, outgrow every rival.</td><td align="left">A physics laboratory: drop the whole Solar System around the horizon, bend gravity and time, stage mergers.</td></tr>
+<tr><td align="left">Win condition</td><td align="left">Ascend past the Ultramassive era and transcend</td><td align="left">None — it is a toy</td></tr>
+<tr><td align="left">Lose condition</td><td align="left">Evaporate to nothing, or be swallowed by a bigger rival</td><td align="left">None</td></tr>
+<tr><td align="left">Systems</td><td align="left">Score, combos ×2–×20, gravitational-wave surge, time dilation, rivals, magnetars</td><td align="left">10 launch tools, 7 staged scenarios, G / time / mass / spin sliders, pause &amp; single-step</td></tr>
+<tr><td align="left">Camera</td><td align="left">Follows the hole, eats get cinematic</td><td align="left">Auto-fit or manual wheel-zoom, right-drag to move the hole</td></tr>
+</tbody></table>
+
 
 ## What is actually ray-traced
 
@@ -74,27 +85,31 @@ And in the simulation layer: softened Newtonian N-body gravity with a symplectic
 
 ## Controls
 
-| Evolution | | Sandbox | |
-| :--- | :--- | :--- | :--- |
-| `W A S D` / arrows / hold pointer | steer the hole | left-drag from a point | slingshot-launch a body (with live trajectory preview) |
-| `Space` | gravitational-wave surge | `1`–`0` | pick the launch tool |
-| `Shift` (hold) or the button | time dilation | wheel · right-drag | zoom · move the hole |
-| `P` / `Esc` | pause | `L` · `.` | laboratory panel · single-step |
-| `C` · `F` · `M` · `G` | photo · fullscreen · mute · grid | `Space` | pause the lab · `C` · `F` · `M` · `G` as above |
+<table width="100%">
+<thead><tr><th align="left">Evolution</th><th align="left"></th><th align="left">Sandbox</th><th align="left"></th></tr></thead><tbody>
+<tr><td align="left"><code>W A S D</code> / arrows / hold pointer</td><td align="left">steer the hole</td><td align="left">left-drag from a point</td><td align="left">slingshot-launch a body (with live trajectory preview)</td></tr>
+<tr><td align="left"><code>Space</code></td><td align="left">gravitational-wave surge</td><td align="left"><code>1</code>–<code>0</code></td><td align="left">pick the launch tool</td></tr>
+<tr><td align="left"><code>Shift</code> (hold) or the button</td><td align="left">time dilation</td><td align="left">wheel · right-drag</td><td align="left">zoom · move the hole</td></tr>
+<tr><td align="left"><code>P</code> / <code>Esc</code></td><td align="left">pause</td><td align="left"><code>L</code> · <code>.</code></td><td align="left">laboratory panel · single-step</td></tr>
+<tr><td align="left"><code>C</code> · <code>F</code> · <code>M</code> · <code>G</code></td><td align="left">photo · fullscreen · mute · grid</td><td align="left"><code>Space</code></td><td align="left">pause the lab · <code>C</code> · <code>F</code> · <code>M</code> · <code>G</code> as above</td></tr>
+</tbody></table>
+
 
 On touch: drag steers in Evolution; tap drops a body and drag-back slingshots in Sandbox.
 
 ## The seven eras
 
-| Era | Mass threshold | What it feels like |
-| :--- | :--- | :--- |
-| **I — Quantum Micro** | 10⁻⁶ M☉ | A whisper of spacetime — fading unless fed. |
-| **II — Stellar-Mass** | ≈ 3 M☉ | Born of a dying star. Hungry. |
-| **III — Intermediate** | ≈ 300 M☉ | The missing link of the cosmos. |
-| **IV — Supermassive** | ≈ 3×10⁵ M☉ | The heart of a galaxy. |
-| **V — Quasar** | ≈ 2×10⁹ M☉ | The brightest engine in the universe. |
-| **VI — Ultramassive** | ≈ 6×10¹⁰ M☉ | Rivaling the heaviest ever catalogued. |
-| **VII — Transcendent** | ≥ 10¹² M☉ | Past every catalogued monster. Even light leans toward you. |
+<table width="100%">
+<thead><tr><th align="left">Era</th><th align="left">Mass threshold</th><th align="left">What it feels like</th></tr></thead><tbody>
+<tr><td align="left"><strong>I — Quantum Micro</strong></td><td align="left">10⁻⁶ M☉</td><td align="left">A whisper of spacetime — fading unless fed.</td></tr>
+<tr><td align="left"><strong>II — Stellar-Mass</strong></td><td align="left">≈ 3 M☉</td><td align="left">Born of a dying star. Hungry.</td></tr>
+<tr><td align="left"><strong>III — Intermediate</strong></td><td align="left">≈ 300 M☉</td><td align="left">The missing link of the cosmos.</td></tr>
+<tr><td align="left"><strong>IV — Supermassive</strong></td><td align="left">≈ 3×10⁵ M☉</td><td align="left">The heart of a galaxy.</td></tr>
+<tr><td align="left"><strong>V — Quasar</strong></td><td align="left">≈ 2×10⁹ M☉</td><td align="left">The brightest engine in the universe.</td></tr>
+<tr><td align="left"><strong>VI — Ultramassive</strong></td><td align="left">≈ 6×10¹⁰ M☉</td><td align="left">Rivaling the heaviest ever catalogued.</td></tr>
+<tr><td align="left"><strong>VII — Transcendent</strong></td><td align="left">≥ 10¹² M☉</td><td align="left">Past every catalogued monster. Even light leans toward you.</td></tr>
+</tbody></table>
+
 
 ## How it works
 
@@ -128,3 +143,21 @@ Offline: completely. Phones: tuned for it — panels collapse to phone widths, d
 
 **My laptop fans spin up.**
 The ray tracer is capped at ~2.6 MP of internal resolution and auto-scales down if the frame rate drops — within about two seconds, not twenty; "Lite" quality mode in Settings halves it further.
+
+## Project structure
+
+```
+Umbra-Ascendant/
+├── index.html             ← the whole odyssey (≈501 KiB, runs offline)
+├── README.md              ← this file (English)
+├── README.FA.md           ← its Persian twin
+├── PREVIEW-START.png      ← start-screen hero
+├── PREVIEW-EVOLUTION.png  ← Evolution gameplay
+├── PREVIEW-SANDBOX.png    ← Sandbox, Solar System scenario
+├── LICENSE                ← Apache License 2.0
+└── SECURITY.md            ← security policy & legal disclaimer
+```
+
+## License
+
+Released under the [Apache License 2.0](LICENSE); see [SECURITY.md](SECURITY.md) for the security policy and disclaimer.
