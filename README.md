@@ -13,7 +13,7 @@ English | [فارسی](README.FA.md)
 
 **▶ [Play online](https://polaris-void.github.io/Umbra-Ascendant/)** · **⬇ [Download Umbra-Ascendant.html (v5)](https://github.com/Polaris-Void/Umbra-Ascendant/releases/download/v5/Umbra-Ascendant.html)** · [Two ways to play](#two-ways-to-play) · [Controls](#controls) · [How it works](#how-it-works)
 
-<a href="#play"><img src="PREVIEW-START.png" alt="Umbra Ascendant — start screen" width="100%"></a>
+<a href="#play"><img src="PREVIEW.png" alt="Umbra Ascendant — start screen" width="100%"></a>
 
 **A cinematic black-hole odyssey — ray-traced live on your GPU, in one offline HTML file.**
 

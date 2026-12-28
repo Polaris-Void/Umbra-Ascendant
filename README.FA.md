@@ -13,7 +13,7 @@
 
 **▶ [بازی آنلاین](https://polaris-void.github.io/Umbra-Ascendant/)** · **⬇ [دانلود Umbra-Ascendant.html (نسخهٔ ۵)](https://github.com/Polaris-Void/Umbra-Ascendant/releases/download/v5/Umbra-Ascendant.html)**
 
-<a href="#بازی"><img src="PREVIEW-START.png" alt="اوجِ سایه — صفحه‌ی شروع" width="100%"></a>
+<a href="#بازی"><img src="PREVIEW.FA.png" alt="اوجِ سایه — صفحه‌ی شروع" width="100%"></a>
 
 **یک اُدیسه‌ی سینمایی سیاه‌چاله — ردیابی پرتو، زنده روی کارت گرافیک شما، در یک فایل HTML آفلاین.**
 
