@@ -31,6 +31,13 @@ Umbra Ascendant is a playable general-relativity toybox. Photon paths are integr
 </tbody></table>
 
 
+
+## Dark & light
+
+Both themes, side by side — your choice, remembered.
+
+<p align="center"><img src="PREVIEW-THEMES.png" alt="Dark and light themes" width="100%"></p>
+
 ## Play
 
 <table width="100%">

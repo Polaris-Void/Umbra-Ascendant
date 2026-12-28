@@ -31,6 +31,17 @@
 </tbody></table>
 
 
+
+<div dir="rtl">
+
+## حالت تیره و روشن
+
+هر دو تم، کنار هم — انتخاب با شماست و ماندگار می‌ماند.
+
+</div>
+
+<p align="center"><img src="PREVIEW-THEMES.FA.png" alt="حالت تیره و روشن" width="100%"></p>
+
 ## بازی
 
 <table dir="rtl" width="100%">
