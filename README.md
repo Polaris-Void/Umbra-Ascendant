@@ -21,7 +21,7 @@ English | [فارسی](README.FA.md)
 
 ---
 
-Umbra Ascendant is a playable general-relativity toybox. Photon paths are integrated through the Schwarzschild metric per-pixel in a WebGL2 fragment shader, so the Einstein ring, the photon ring, the lensed far side of the accretion disk and the pitch-black shadow all emerge from the mathematics rather than being painted on. Around that singularity spins the real Solar System — every planet, five dwarfs and the Moon, with true masses and radii — ready to be devoured, or staged into binary dances, cluster implosions and horizon-kissing mergers. Everything — engine, physics, procedural audio, Vazirmatn typeface and the bilingual interface — ships inside a single 512 KB `index.html` with zero runtime dependencies and zero network requests.
+Umbra Ascendant is a playable general-relativity toybox. Photon paths are integrated through the Schwarzschild metric per-pixel in a WebGL2 fragment shader, so the lensed far side of the accretion disk and the shadow emerge from the mathematics; a few glow terms (the photon ring, halo and Einstein-ring brightening) are analytic additions painted on top, detailed honestly below. Around that singularity spins the real Solar System — every planet, five dwarfs and the Moon, with true masses and radii — ready to be devoured, or staged into binary dances, cluster implosions and horizon-kissing mergers. Everything — engine, physics, procedural audio, Vazirmatn typeface and the bilingual interface — ships inside a single 512 KB `index.html` with zero runtime dependencies and zero network requests.
 
 "Umbra" is the darkest region of a shadow — the part where the light source is fully occluded — and it is exactly what a black hole casts on the sky. "Ascendant" is the climb through seven cosmic eras. The Persian name, **اوجِ سایه**, is the apex of shadow.
 
@@ -58,7 +58,7 @@ The interface opens in English by default; **فارسی** is one click away on e
 <tr><td align="left">Win condition</td><td align="left">Ascend past the Ultramassive era and transcend</td><td align="left">None — it is a toy</td></tr>
 <tr><td align="left">Lose condition</td><td align="left">Evaporate to nothing, or be swallowed by a bigger rival</td><td align="left">None</td></tr>
 <tr><td align="left">Systems</td><td align="left">Score, combos ×2–×20, gravitational-wave surge, time dilation, rivals, magnetars</td><td align="left">10 launch tools, 7 staged scenarios, G / time / mass / spin sliders, pause &amp; single-step</td></tr>
-<tr><td align="left">Camera</td><td align="left">Follows the hole, eats get cinematic</td><td align="left">Auto-fit or manual wheel-zoom, right-drag to move the hole</td></tr>
+<tr><td align="left">Camera</td><td align="left">Follows the hole, eats get cinematic</td><td align="left">Auto-fit or manual wheel-zoom, middle-drag to move the hole</td></tr>
 </tbody></table>
 
 
@@ -67,9 +67,9 @@ The interface opens in English by default; **فارسی** is one click away on e
 The backdrop is a per-pixel geodesic integrator, not a texture with filters:
 
 - **Null geodesics in the Schwarzschild metric** (r_s = 1) are marched with adaptive steps — finer near the photon sphere — for every pixel close to the hole; far pixels use the weak-field deflection `2/b`, keeping the frame cheap.
-- **The shadow edge is the analytic critical impact parameter** `b = 3√3/2 · r_s ≈ 2.598 r_s`, blended over ~1.5 px so the silhouette is stable — a per-pixel capture test alone would dot the rim with flipping specks.
-- **The photon ring** emerges at `b ≈ 2.66 r_s`, widened with pixel footprint to preserve total energy — sub-pixel rings otherwise alias into flickering dashed rims.
-- **The Einstein ring**: the nebula layer carries true magnification as stars sweep past conjunction; point stars are deflected but never extra-boosted — boosted dots read as noise.
+- **The shadow edge is the analytic critical impact parameter** `b = 3√3/2 · r_s ≈ 2.598 r_s`, blended over ±1.5 px (≈3 px total) so the silhouette is stable — a per-pixel capture test alone would dot the rim with flipping specks.
+- **The photon ring is painted, not emergent**: an analytic Gaussian at `b ≈ 2.66 r_s`, widened with pixel footprint to preserve total energy — sub-pixel rings otherwise alias into flickering dashed rims. A matching analytic halo (`smoothstep(2.35, 2.75, b)`) is added after the shadow test, so a faint warm glow deliberately bleeds just inside the shadow's edge; the shadow is near-black, not pitch-black.
+- **The Einstein ring**: lensing deflection is real, but the brightening is a painted magnification boost — a Gaussian centred at `b ≈ 4.6 r_s` (up to +70%) applied to the nebula layer only; point stars are deflected but never extra-boosted — boosted dots read as noise.
 - **Relativistic beaming and gravitational redshift**: the disk's orbital `β` boosts the approaching side (`∝ dop^2.6`) while `√(1 − 1/r)` reddens the inner edge — the disk is brighter and bluer on one side by the maths, not by a gradient.
 - **A star-free rim**: lensing piles star images up against the shadow, which would read as speckle; the immediate annulus keeps the nebula and clears the starfield.
 - **Baked sky with mip-chain LOD** — nebula and a 2048² star atlas are baked once (GPU fbm / canvas sprites) and sampled at the mip level the pixel footprint demands, so heavily lensed sky filters instead of aliasing into white specks.
@@ -96,7 +96,7 @@ And in the simulation layer: softened Newtonian N-body gravity with a symplectic
 <thead><tr><th align="left">Evolution</th><th align="left"></th><th align="left">Sandbox</th><th align="left"></th></tr></thead><tbody>
 <tr><td align="left"><code>W A S D</code> / arrows / hold pointer</td><td align="left">steer the hole</td><td align="left">left-drag from a point</td><td align="left">slingshot-launch a body (with live trajectory preview)</td></tr>
 <tr><td align="left"><code>Space</code></td><td align="left">gravitational-wave surge</td><td align="left"><code>1</code>–<code>0</code></td><td align="left">pick the launch tool</td></tr>
-<tr><td align="left"><code>Shift</code> (hold) or the button</td><td align="left">time dilation</td><td align="left">wheel · right-drag</td><td align="left">zoom · move the hole</td></tr>
+<tr><td align="left"><code>Shift</code> (hold) or the button</td><td align="left">time dilation</td><td align="left">wheel · middle-drag</td><td align="left">zoom · move the hole</td></tr>
 <tr><td align="left"><code>P</code> / <code>Esc</code></td><td align="left">pause</td><td align="left"><code>L</code> · <code>.</code></td><td align="left">laboratory panel · single-step</td></tr>
 <tr><td align="left"><code>C</code> · <code>F</code> · <code>M</code> · <code>G</code></td><td align="left">photo · fullscreen · mute · grid</td><td align="left"><code>Space</code></td><td align="left">pause the lab · <code>C</code> · <code>F</code> · <code>M</code> · <code>G</code> as above</td></tr>
 </tbody></table>
@@ -140,7 +140,7 @@ No network requests of any kind — no analytics, no telemetry, no fonts or asse
 It is the same physics — a thin accretion disk seen nearly edge-on around a Schwarzschild hole — computed live rather than rendered offline by a render farm. The top arc over the shadow is the lensed far side of the disk; the bright side is relativistic beaming.
 
 **Is the physics real?**
-The optics are genuinely general-relativistic (per-pixel geodesics in the Schwarzschild metric). The orbital dynamics are deliberately softened Newtonian plus phenomenological ISCO/GW terms — real post-Newtonian integration is outside one file's budget, and the game is better for it.
+The core optics are general-relativistic (per-pixel geodesics in the Schwarzschild metric), with analytic painted additions for the photon ring, halo and Einstein-ring brightening, as listed above. The orbital dynamics are deliberately softened Newtonian plus phenomenological ISCO/GW terms — real post-Newtonian integration is outside one file's budget, and the game is better for it.
 
 **Where are the sound files?**
 There are none. Every drone, chime, crackle and chirp is synthesized from oscillators and noise buffers at runtime.
@@ -158,7 +158,10 @@ Umbra-Ascendant/
 ├── index.html             ← the whole odyssey (≈501 KiB, runs offline)
 ├── README.md              ← this file (English)
 ├── README.FA.md           ← its Persian twin
-├── PREVIEW-START.png      ← start-screen hero
+├── PREVIEW.png            ← hero preview (English)
+├── PREVIEW.FA.png         ← hero preview (Persian)
+├── PREVIEW-THEMES.png     ← dark & light, side by side (English)
+├── PREVIEW-THEMES.FA.png  ← dark & light, side by side (Persian)
 ├── PREVIEW-EVOLUTION.png  ← Evolution gameplay
 ├── PREVIEW-SANDBOX.png    ← Sandbox, Solar System scenario
 ├── LICENSE                ← Apache License 2.0
