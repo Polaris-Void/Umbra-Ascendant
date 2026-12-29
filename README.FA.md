@@ -11,7 +11,7 @@
 [![فارسی و انگلیسی](https://img.shields.io/badge/i18n-fa%20%C2%B7%20en-d4a72c)](#)
 [![مجوز آپاچی ۲](https://img.shields.io/badge/license-Apache--2.0-blue)](#)
 
-**▶ [بازی آنلاین](https://polaris-void.github.io/Umbra-Ascendant/)** · **⬇ [دانلود Umbra-Ascendant.html (نسخهٔ ۵)](https://github.com/Polaris-Void/Umbra-Ascendant/releases/download/v5/Umbra-Ascendant.html)**
+**▶ [بازی آنلاین](https://polaris-void.github.io/Umbra-Ascendant/)** · **⬇ [دانلود Umbra-Ascendant.html (نسخهٔ ۶)](https://github.com/Polaris-Void/Umbra-Ascendant/releases/download/V6/Umbra-Ascendant.html)**
 
 <a href="#بازی"><img src="PREVIEW.FA.png" alt="اوجِ سایه — صفحه‌ی شروع" width="100%"></a>
 

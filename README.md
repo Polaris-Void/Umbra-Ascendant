@@ -11,7 +11,7 @@ English | [فارسی](README.FA.md)
 [![Persian and English](https://img.shields.io/badge/i18n-fa%20%C2%B7%20en-d4a72c)](#)
 [![Apache 2.0 license](https://img.shields.io/badge/license-Apache--2.0-blue)](#)
 
-**▶ [Play online](https://polaris-void.github.io/Umbra-Ascendant/)** · **⬇ [Download Umbra-Ascendant.html (v5)](https://github.com/Polaris-Void/Umbra-Ascendant/releases/download/v5/Umbra-Ascendant.html)** · [Two ways to play](#two-ways-to-play) · [Controls](#controls) · [How it works](#how-it-works)
+**▶ [Play online](https://polaris-void.github.io/Umbra-Ascendant/)** · **⬇ [Download Umbra-Ascendant.html (V6)](https://github.com/Polaris-Void/Umbra-Ascendant/releases/download/V6/Umbra-Ascendant.html)** · [Two ways to play](#two-ways-to-play) · [Controls](#controls) · [How it works](#how-it-works)
 
 <a href="#play"><img src="PREVIEW.png" alt="Umbra Ascendant — start screen" width="100%"></a>
 
