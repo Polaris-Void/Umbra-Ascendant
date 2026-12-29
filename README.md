@@ -2,7 +2,7 @@
 
 English | [فارسی](README.FA.md)
 
-**V6 · 2 modes · 7 eras · 33 body kinds · ≈501 KiB**
+**V6 · 2 modes · 7 eras · 27 body kinds · ≈501 KiB**
 
 [![offline 100%](https://img.shields.io/badge/offline-100%25-0b7d72)](#privacy)
 [![one HTML file](https://img.shields.io/badge/file-one%20HTML-2dd4bf)](#play)
@@ -11,7 +11,7 @@ English | [فارسی](README.FA.md)
 [![Persian and English](https://img.shields.io/badge/i18n-fa%20%C2%B7%20en-d4a72c)](#features)
 [![Apache 2.0 license](https://img.shields.io/badge/license-Apache--2.0-blue)](#license)
 
-**▶ [Play online](https://polaris-void.github.io/Umbra-Ascendant/)** · **⬇ [Download Umbra-Ascendant.html (V6)](https://github.com/Polaris-Void/Umbra-Ascendant/releases/download/V6/Umbra-Ascendant.html)** · [Two ways to play](#two-ways-to-play) · [Controls](#controls) · [How it works](#how-it-works)
+**▶ [Play online](https://polaris-void.github.io/Umbra-Ascendant/#lang=en)** · **⬇ [Download Umbra-Ascendant.html (V6)](https://github.com/Polaris-Void/Umbra-Ascendant/releases/download/V6/Umbra-Ascendant.html)** · [Two ways to play](#two-ways-to-play) · [Controls](#controls) · [How it works](#how-it-works)
 
 <a href="#play"><img src="PREVIEW.png" alt="Umbra Ascendant — start screen" width="100%"></a>
 
@@ -42,8 +42,8 @@ Both themes, side by side — your choice, remembered.
 
 <table width="100%">
 <thead><tr><th align="left">How</th><th align="left">Where</th></tr></thead><tbody>
-<tr><td align="left"><strong>In the browser</strong></td><td align="left"><a href="https://polaris-void.github.io/Umbra-Ascendant/">polaris-void.github.io/Umbra-Ascendant</a> — nothing to install</td></tr>
-<tr><td align="left"><strong>Download &amp; keep</strong></td><td align="left">Grab <code>Umbra-Ascendant.html</code> from the <a href="../../releases">V6 release</a> and double-click it — no server, no internet, it runs from the file itself</td></tr>
+<tr><td align="left"><strong>In the browser</strong></td><td align="left"><a href="https://polaris-void.github.io/Umbra-Ascendant/#lang=en">polaris-void.github.io/Umbra-Ascendant</a> — nothing to install</td></tr>
+<tr><td align="left"><strong>Download &amp; keep</strong></td><td align="left">Grab <code>Umbra-Ascendant.html</code> from the <a href="https://github.com/Polaris-Void/Umbra-Ascendant/releases">V6 release</a> and double-click it — no server, no internet, it runs from the file itself</td></tr>
 <tr><td align="left"><strong>From this repo</strong></td><td align="left">The <code>index.html</code> at the root is the same artifact Pages serves — open it locally</td></tr>
 </tbody></table>
 
@@ -79,7 +79,7 @@ And in the simulation layer: softened Newtonian N-body gravity with a symplectic
 ## Features
 
 - **Two full modes** — the seven-era Evolution climb and the tool-driven Sandbox laboratory.
-- **The real Solar System** — all eight planets, the Moon, Pluto, Ceres, Haumea, Makemake and Eris with true masses (NASA fact-sheet values), plus six stellar classes, neutron stars, magnetars, exotic matter and rival black holes — 33 kinds in the catalog.
+- **The real Solar System** — all eight planets, the Moon, Pluto, Ceres, Haumea, Makemake and Eris with true masses (NASA fact-sheet values), plus six stellar classes, neutron stars, magnetars, exotic matter and rival black holes — 27 kinds in the catalog.
 - **7 staged scenarios** — Solar System, Solar Collapse, Stellar Swarm, Binary Stars, Stellar Cluster, Binary Dance, Black Hole Merger (with a GW150914-style chirp).
 - **19 achievements** — from your first swallow to taming a magnetar and eating every planet in one run.
 - **A HUD with real telemetry** — mass in solar masses, Schwarzschild radius in km/AU, disk temperature, spin a\*, tidal-drain rate — all live, all formatted in your locale's digits.

@@ -2,7 +2,7 @@
 
 [English](README.md) | فارسی
 
-**نسخهٔ ۶ · ۲ حالت · ۷ دوران · ۳۳ نوع جرم · ≈۵۰۱ کیلوبایت**
+**نسخهٔ ۶ · ۲ حالت · ۷ دوران · ۲۷ نوع جرم · ≈۵۰۱ کیلوبایت**
 
 [![آفلاین صددرصد](https://img.shields.io/badge/offline-100%25-0b7d72)](#privacy-fa)
 [![یک فایل HTML](https://img.shields.io/badge/file-one%20HTML-2dd4bf)](#play-fa)
@@ -11,7 +11,7 @@
 [![فارسی و انگلیسی](https://img.shields.io/badge/i18n-fa%20%C2%B7%20en-d4a72c)](#features-fa)
 [![مجوز آپاچی ۲](https://img.shields.io/badge/license-Apache--2.0-blue)](#license-fa)
 
-**▶ [بازی آنلاین](https://polaris-void.github.io/Umbra-Ascendant/)** · **⬇ [دانلود Umbra-Ascendant.html (نسخهٔ ۶)](https://github.com/Polaris-Void/Umbra-Ascendant/releases/download/V6/Umbra-Ascendant.html)**
+**▶ [بازی آنلاین](https://polaris-void.github.io/Umbra-Ascendant/#lang=fa)** · **⬇ [دانلود Umbra-Ascendant.html (نسخهٔ ۶)](https://github.com/Polaris-Void/Umbra-Ascendant/releases/download/V6/Umbra-Ascendant.html)**
 
 <a href="#بازی"><img src="PREVIEW.FA.png" alt="اوجِ سایه — صفحه‌ی شروع" width="100%"></a>
 
@@ -47,8 +47,8 @@
 
 <table dir="rtl" width="100%">
 <thead><tr><th align="right">چطور</th><th align="right">کجا</th></tr></thead><tbody>
-<tr><td align="right"><strong>در مرورگر</strong></td><td align="right"><a href="https://polaris-void.github.io/Umbra-Ascendant/">polaris-void.github.io/Umbra-Ascendant</a> — بدون نیاز به نصب</td></tr>
-<tr><td align="right"><strong>دانلود و نگه‌داشتن</strong></td><td align="right">فایل <code>Umbra-Ascendant.html</code> را از <a href="../../releases">ریلیز V6</a> دانلود کنید و دوبار روی آن کلیک کنید — بدون سرور، بدون اینترنت؛ از خودِ فایل اجرا می‌شود</td></tr>
+<tr><td align="right"><strong>در مرورگر</strong></td><td align="right"><a href="https://polaris-void.github.io/Umbra-Ascendant/#lang=fa">polaris-void.github.io/Umbra-Ascendant</a> — بدون نیاز به نصب</td></tr>
+<tr><td align="right"><strong>دانلود و نگه‌داشتن</strong></td><td align="right">فایل <code>Umbra-Ascendant.html</code> را از <a href="https://github.com/Polaris-Void/Umbra-Ascendant/releases">ریلیز V6</a> دانلود کنید و دوبار روی آن کلیک کنید — بدون سرور، بدون اینترنت؛ از خودِ فایل اجرا می‌شود</td></tr>
 <tr><td align="right"><strong>از همین ریپو</strong></td><td align="right"><code>index.html</code> در ریشه‌ی ریپو همان فایلی است که GitHub Pages سرو می‌کند — همین را به‌صورت محلی باز کنید</td></tr>
 </tbody></table>
 
@@ -85,7 +85,7 @@
 ## ویژگی‌ها
 
 - **دو حالتِ کامل** — صعودِ هفت‌دورانیِ تکامل و آزمایشگاهِ آزادِ ابزارمحور.
-- **منظومه‌ی شمسیِ واقعی** — هر هشت سیاره، ماه، پلوتو، سرس، هائومیا، ماکِمَکِ و اریس با جرم‌های واقعی (برگه‌های داده‌ی ناسا)، به‌اضافه‌ی شش رده‌ی ستاره‌ای، ستاره‌های نوترونی، مگنتارها، ماده‌ی عجیب و سیاه‌چاله‌های رقیب — ۳۳ گونه در فهرست.
+- **منظومه‌ی شمسیِ واقعی** — هر هشت سیاره، ماه، پلوتو، سرس، هائومیا، ماکِمَکِ و اریس با جرم‌های واقعی (برگه‌های داده‌ی ناسا)، به‌اضافه‌ی شش رده‌ی ستاره‌ای، ستاره‌های نوترونی، مگنتارها، ماده‌ی عجیب و سیاه‌چاله‌های رقیب — ۲۷ گونه در فهرست.
 - **۷ سناریوی آماده** — منظومه‌ی شمسی، فروپاشیِ خورشیدی، ازدحامِ ستاره‌ای، ستاره‌های دوتایی، خوشه‌ی ستاره‌ای، رقصِ دوتایی، ادغامِ سیاه‌چاله‌ها (با چیرپِ شبیهِ GW150914).
 - **۱۹ دستاورد** — از نخستین بلع تا رام‌کردنِ مگنتار و بلعیدنِ هر هشت سیاره در یک بازی.
 - **HUD با تله‌متریِ واقعی** — جرم بر حسب جرم خورشیدی، شعاع شوارتزشیلد بر حسب کیلومتر/AU، دمای قرص، اسپین a*، نرخ تخلیه‌ی کشندی — همگی زنده و با ارقامِ زبانِ انتخاب‌شده‌ی شما.
