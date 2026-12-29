@@ -2,14 +2,14 @@
 
 English | [فارسی](README.FA.md)
 
-**v5 · 2 modes · 7 eras · 33 body kinds · ≈501 KiB**
+**V6 · 2 modes · 7 eras · 33 body kinds · ≈501 KiB**
 
-[![offline 100%](https://img.shields.io/badge/offline-100%25-0b7d72)](#)
-[![one HTML file](https://img.shields.io/badge/file-one%20HTML-2dd4bf)](#)
-[![no telemetry](https://img.shields.io/badge/telemetry-none-0b7d72)](#)
-[![zero dependencies](https://img.shields.io/badge/dependencies-0-2ea44f)](#)
-[![Persian and English](https://img.shields.io/badge/i18n-fa%20%C2%B7%20en-d4a72c)](#)
-[![Apache 2.0 license](https://img.shields.io/badge/license-Apache--2.0-blue)](#)
+[![offline 100%](https://img.shields.io/badge/offline-100%25-0b7d72)](#privacy)
+[![one HTML file](https://img.shields.io/badge/file-one%20HTML-2dd4bf)](#play)
+[![no telemetry](https://img.shields.io/badge/telemetry-none-0b7d72)](#privacy)
+[![zero dependencies](https://img.shields.io/badge/dependencies-0-2ea44f)](#how-it-works)
+[![Persian and English](https://img.shields.io/badge/i18n-fa%20%C2%B7%20en-d4a72c)](#features)
+[![Apache 2.0 license](https://img.shields.io/badge/license-Apache--2.0-blue)](#license)
 
 **▶ [Play online](https://polaris-void.github.io/Umbra-Ascendant/)** · **⬇ [Download Umbra-Ascendant.html (V6)](https://github.com/Polaris-Void/Umbra-Ascendant/releases/download/V6/Umbra-Ascendant.html)** · [Two ways to play](#two-ways-to-play) · [Controls](#controls) · [How it works](#how-it-works)
 
@@ -21,7 +21,7 @@ English | [فارسی](README.FA.md)
 
 ---
 
-Umbra Ascendant is a playable general-relativity toybox. Photon paths are integrated through the Schwarzschild metric per-pixel in a WebGL2 fragment shader, so the lensed far side of the accretion disk and the shadow emerge from the mathematics; a few glow terms (the photon ring, halo and Einstein-ring brightening) are analytic additions painted on top, detailed honestly below. Around that singularity spins the real Solar System — every planet, five dwarfs and the Moon, with true masses and radii — ready to be devoured, or staged into binary dances, cluster implosions and horizon-kissing mergers. Everything — engine, physics, procedural audio, Vazirmatn typeface and the bilingual interface — ships inside a single 512 KB `index.html` with zero runtime dependencies and zero network requests.
+Umbra Ascendant is a playable general-relativity toybox. Photon paths are integrated through the Schwarzschild metric per-pixel in a WebGL2 fragment shader, so the lensed far side of the accretion disk and the shadow emerge from the mathematics; a few glow terms (the photon ring, halo and Einstein-ring brightening) are analytic additions painted on top, detailed honestly below. Around that singularity spins the real Solar System — every planet, five dwarfs and the Moon, with true masses and radii — ready to be devoured, or staged into binary dances, cluster implosions and horizon-kissing mergers. Everything — engine, physics, procedural audio, Vazirmatn typeface and the bilingual interface — ships inside a single 501 KiB `index.html` with zero runtime dependencies and zero network requests.
 
 "Umbra" is the darkest region of a shadow — the part where the light source is fully occluded — and it is exactly what a black hole casts on the sky. "Ascendant" is the climb through seven cosmic eras. The Persian name, **اوجِ سایه**, is the apex of shadow.
 
@@ -43,7 +43,7 @@ Both themes, side by side — your choice, remembered.
 <table width="100%">
 <thead><tr><th align="left">How</th><th align="left">Where</th></tr></thead><tbody>
 <tr><td align="left"><strong>In the browser</strong></td><td align="left"><a href="https://polaris-void.github.io/Umbra-Ascendant/">polaris-void.github.io/Umbra-Ascendant</a> — nothing to install</td></tr>
-<tr><td align="left"><strong>Download &amp; keep</strong></td><td align="left">Grab <code>Umbra-Ascendant.html</code> from the <a href="../../releases">v5 release</a> and double-click it — no server, no internet, it runs from the file itself</td></tr>
+<tr><td align="left"><strong>Download &amp; keep</strong></td><td align="left">Grab <code>Umbra-Ascendant.html</code> from the <a href="../../releases">V6 release</a> and double-click it — no server, no internet, it runs from the file itself</td></tr>
 <tr><td align="left"><strong>From this repo</strong></td><td align="left">The <code>index.html</code> at the root is the same artifact Pages serves — open it locally</td></tr>
 </tbody></table>
 
