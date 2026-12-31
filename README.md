@@ -162,8 +162,10 @@ Umbra-Ascendant/
 ├── PREVIEW.FA.png         ← hero preview (Persian)
 ├── PREVIEW-THEMES.png     ← dark & light, side by side (English)
 ├── PREVIEW-THEMES.FA.png  ← dark & light, side by side (Persian)
-├── PREVIEW-EVOLUTION.png  ← Evolution gameplay
-├── PREVIEW-SANDBOX.png    ← Sandbox, Solar System scenario
+├── PREVIEW-EVOLUTION.png  ← Evolution gameplay (English)
+├── PREVIEW-EVOLUTION.FA.png ← Evolution gameplay (Persian)
+├── PREVIEW-SANDBOX.png    ← Sandbox, Solar System scenario (English)
+├── PREVIEW-SANDBOX.FA.png ← Sandbox, Solar System scenario (Persian)
 ├── LICENSE                ← Apache License 2.0
 └── SECURITY.md            ← security policy & legal disclaimer
 ```
